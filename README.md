@@ -1,3 +1,6 @@
+<img width="493" height="571" alt="image" src="https://github.com/user-attachments/assets/0a1bd6c4-e135-4508-aed9-33ab9cebe218" />
+
+
 # BezLFG – Group Finder for WildStar
 
 **English** · [Deutsch](docs/README.de.md) · [Français](docs/README.fr.md)
